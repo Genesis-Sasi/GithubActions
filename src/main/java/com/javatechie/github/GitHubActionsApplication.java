@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class GitHubActionsApplication {
 
-    @GetMapping(/getWecome)
+    @GetMapping("/getWecome")
     public String welcome(){
 
         return "Welcome Java Techie";
